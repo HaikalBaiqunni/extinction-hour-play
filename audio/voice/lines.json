@@ -1,0 +1,2703 @@
+[
+ {
+  "id": "hale-tonight-tokyo-kyoto-and-osaka-share-one-heart",
+  "who": "HALE",
+  "text": "Tonight, Tokyo, Kyoto and Osaka share one heart!",
+  "how": "stage"
+ },
+ {
+  "id": "hale-clean-power-for-as-long-as-there-s-time",
+  "who": "HALE",
+  "text": "Clean power. For as long as there’s time.",
+  "how": "stage"
+ },
+ {
+  "id": "sota-something-s-pulling-back-shut-it-down-shut-it-down",
+  "who": "SOTA",
+  "text": "Something’s pulling back. Shut it down. Shut it down!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-it-s-year-eleven-there-s-four-hundred-and-twelve-of-us-",
+  "who": "SOTA",
+  "text": "It’s year eleven. There’s four hundred and twelve of us left.",
+  "how": "low"
+ },
+ {
+  "id": "sota-can-anybody-hear-me-the-machine-it-s-still-running",
+  "who": "SOTA",
+  "text": "Can anybody hear me? The machine... it’s still running.",
+  "how": "low"
+ },
+ {
+  "id": "brandt-okay-the-gate-s-holding-rin-teo-go-find-that-signal",
+  "who": "BRANDT",
+  "text": "Okay, the gate’s holding. Rin, Teo, go find that signal.",
+  "how": ""
+ },
+ {
+  "id": "rin-my-brother-s-twenty-four-that-voice-wasn-t",
+  "who": "RIN",
+  "text": "My brother’s twenty-four. That voice wasn’t.",
+  "how": "low"
+ },
+ {
+  "id": "teo-it-s-been-three-days-rin-trees-don-t-grow-through-a-bus-",
+  "who": "TEO",
+  "text": "It’s been three days, Rin. Trees don’t grow through a bus in three days.",
+  "how": ""
+ },
+ {
+  "id": "rin-then-it-hasn-t-been-three-days-not-in-here",
+  "who": "RIN",
+  "text": "Then it hasn’t been three days. Not in here.",
+  "how": "low"
+ },
+ {
+  "id": "teo-tell-me-you-heard-that",
+  "who": "TEO",
+  "text": "Tell me you heard that.",
+  "how": "low"
+ },
+ {
+  "id": "brandt-rin-that-signal-s-right-underneath-you-it-s-coming-fr",
+  "who": "BRANDT",
+  "text": "Rin, that signal’s right underneath you. It’s coming from the station.",
+  "how": ""
+ },
+ {
+  "id": "teo-underneath-great-and-it-s-flooded",
+  "who": "TEO",
+  "text": "Underneath. Great. And it’s flooded.",
+  "how": ""
+ },
+ {
+  "id": "rin-it-s-knee-deep-teo-you-ll-live",
+  "who": "RIN",
+  "text": "It’s knee-deep, Teo. You’ll live.",
+  "how": ""
+ },
+ {
+  "id": "sota-whoever-s-down-there-watch-the-water-the-sea-got-in",
+  "who": "SOTA",
+  "text": "Whoever’s down there, watch the water. The sea got in.",
+  "how": "low"
+ },
+ {
+  "id": "teo-well-that-s-comforting",
+  "who": "TEO",
+  "text": "Well, that’s comforting.",
+  "how": ""
+ },
+ {
+  "id": "news-this-is-not-a-drill-lock-your-doors-and-stay-inside",
+  "who": "NEWS",
+  "text": "This is not a drill. Lock your doors and stay inside.",
+  "how": "stage"
+ },
+ {
+  "id": "woman-don-t-look-back-just-run",
+  "who": "WOMAN",
+  "text": "Don’t look back! Just run!",
+  "how": "shout"
+ },
+ {
+  "id": "captain-form-a-line-get-them-behind-us",
+  "who": "CAPTAIN",
+  "text": "Form a line! Get them behind us!",
+  "how": "shout"
+ },
+ {
+  "id": "captain-left-side-watch-the-left-side",
+  "who": "CAPTAIN",
+  "text": "Left side! Watch the left side!",
+  "how": "shout"
+ },
+ {
+  "id": "woman-shh-it-s-right-there-it-s-right-there",
+  "who": "WOMAN",
+  "text": "Shh. It’s right there. It’s right there.",
+  "how": "low"
+ },
+ {
+  "id": "captain-what-is-that-what-is-that",
+  "who": "CAPTAIN",
+  "text": "What is that? What is that?",
+  "how": "shout"
+ },
+ {
+  "id": "captain-fall-back-everybody-to-the-subway",
+  "who": "CAPTAIN",
+  "text": "Fall back! Everybody to the subway!",
+  "how": "shout"
+ },
+ {
+  "id": "captain-go-take-them-down-there-i-ll-hold-it-here",
+  "who": "CAPTAIN",
+  "text": "Go. Take them down there. I’ll hold it here.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-he-held-it-for-nine-minutes-two-hundred-people-reached",
+  "who": "YOAKE",
+  "text": "He held it for nine minutes. Two hundred people reached the subway.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-the-trains-are-finished-the-road-isn-t-i-found-you-a-r",
+  "who": "YOAKE",
+  "text": "The trains are finished. The road isn’t. I found you a ride.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-an-army-car-with-guns-on-it-i-take-back-everything-i-sai",
+  "who": "TEO",
+  "text": "An army car. With guns on it. I take back everything I said about you.",
+  "how": ""
+ },
+ {
+  "id": "rin-number-seven-this-was-the-captain-s-the-one-who-held-the",
+  "who": "RIN",
+  "text": "Number seven. This was the captain’s. The one who held the subway.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-then-he-d-want-you-to-have-it-i-ll-drive-you-two-shoot",
+  "who": "YOAKE",
+  "text": "Then he’d want you to have it. I’ll drive. You two shoot.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-you-ll-drive-you-re-a-voice-in-a-radio",
+  "who": "TEO",
+  "text": "You’ll drive? You’re a voice in a radio!",
+  "how": ""
+ },
+ {
+  "id": "yoake-i-had-eleven-years-and-a-box-of-spare-parts-seat-belts",
+  "who": "YOAKE",
+  "text": "I had eleven years and a box of spare parts. Seat belts, please.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-kyoto-four-hundred-and-eighty-kilometres-hold-on-teo",
+  "who": "RIN",
+  "text": "Kyoto. Four hundred and eighty kilometres. Hold on, Teo.",
+  "how": ""
+ },
+ {
+  "id": "teo-yoake-where-s-the-rest-of-the-road",
+  "who": "TEO",
+  "text": "Yoake? Where’s the rest of the road?",
+  "how": ""
+ },
+ {
+  "id": "yoake-it-went-to-nagoya-once-that-night-the-coast-was-traded",
+  "who": "YOAKE",
+  "text": "It went to Nagoya, once. That night the coast was traded for somebody else’s sea.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-sixty-seven-million-years-of-water-between-us-and-sota",
+  "who": "RIN",
+  "text": "Sixty-seven million years of water. Between us and Sota.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-look-down-his-people-kept-one-boat-running-all-eleven-",
+  "who": "YOAKE",
+  "text": "Look down. His people kept one boat running, all eleven years. For the day somebody came.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-so-that-s-the-plan-we-sail-to-kyoto",
+  "who": "TEO",
+  "text": "So that’s the plan? We sail to Kyoto?",
+  "how": ""
+ },
+ {
+  "id": "rin-he-waited-eleven-years-teo-i-m-not-going-to-be-late",
+  "who": "RIN",
+  "text": "He waited eleven years, Teo. I’m not going to be late.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-so-the-good-news-is-kyoto-has-a-harbour-now",
+  "who": "YOAKE",
+  "text": "So. The good news is, Kyoto has a harbour now.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-kyoto-doesn-t-have-a-sea-i-flew-over-it-for-six-years",
+  "who": "TEO",
+  "text": "Kyoto doesn’t have a sea. I flew over it for six years.",
+  "how": ""
+ },
+ {
+  "id": "rin-it-does-now-look-at-the-skyline-teo-that-s-osaka",
+  "who": "RIN",
+  "text": "It does now. Look at the skyline, Teo. That’s Osaka.",
+  "how": "low"
+ },
+ {
+  "id": "teo-and-who-s-driving-this-one-you-again",
+  "who": "TEO",
+  "text": "And who’s driving this one? You again?",
+  "how": ""
+ },
+ {
+  "id": "yoake-i-ve-crossed-it-before-twice-it-went-well",
+  "who": "YOAKE",
+  "text": "I’ve crossed it before. Twice, it went well.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-twice-out-of-how-many",
+  "who": "TEO",
+  "text": "Twice? Out of how many?",
+  "how": ""
+ },
+ {
+  "id": "yoake-keep-your-hands-inside-the-boat",
+  "who": "YOAKE",
+  "text": "Keep your hands inside the boat.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-weapons-up-you-take-the-right-i-ve-got-the-left",
+  "who": "RIN",
+  "text": "Weapons up. You take the right, I’ve got the left.",
+  "how": ""
+ },
+ {
+  "id": "yoake-osaka-or-the-piece-of-it-that-came-along",
+  "who": "YOAKE",
+  "text": "Osaka. Or the piece of it that came along.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-the-glass-is-clean-the-oil-s-fresh-somebody-was-here-thi",
+  "who": "RIN",
+  "text": "The glass is clean. The oil’s fresh. Somebody was here this week.",
+  "how": "low"
+ },
+ {
+  "id": "sota-anyone-who-comes-by-sea-come-through-the-market-north-g",
+  "who": "SOTA",
+  "text": "Anyone who comes by sea, come through the market. North gate. It’s safer than the streets.",
+  "how": "low"
+ },
+ {
+  "id": "teo-that-s-a-giant-crab-the-giant-crab-is-still-waving-i-lov",
+  "who": "TEO",
+  "text": "That’s a giant crab. The giant crab is still waving. I love this city.",
+  "how": ""
+ },
+ {
+  "id": "rin-safer-than-the-streets-he-s-never-been-good-at-promises-",
+  "who": "RIN",
+  "text": "Safer than the streets. He’s never been good at promises. Stay close.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-forget-walking-she-d-be-in-kyoto-half-a-day-before-you",
+  "who": "YOAKE",
+  "text": "Forget walking. She’d be in Kyoto half a day before you. So I looked up.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-kazahaya-zero-three-same-unit-as-the-captain-s-car",
+  "who": "TEO",
+  "text": "Kazahaya Zero-Three. Same unit as the captain’s car.",
+  "how": ""
+ },
+ {
+  "id": "yoake-it-came-for-the-patients-on-the-first-night-nobody-eve",
+  "who": "YOAKE",
+  "text": "It came for the patients on the first night. Nobody ever came back for it. I kept the battery warm.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-six-years-over-this-city-you-said-can-you-still-fly",
+  "who": "RIN",
+  "text": "Six years over this city, you said. Can you still fly?",
+  "how": "low"
+ },
+ {
+  "id": "teo-half-a-tank-eleven-years-of-rust-and-a-nest-in-the-tail-",
+  "who": "TEO",
+  "text": "Half a tank, eleven years of rust, and a nest in the tail. I love it.",
+  "how": ""
+ },
+ {
+  "id": "rin-kyoto-teo-follow-the-river-and-stay-under-the-cloud",
+  "who": "RIN",
+  "text": "Kyoto, Teo. Follow the river, and stay under the cloud.",
+  "how": ""
+ },
+ {
+  "id": "teo-ha-did-you-see-that-not-a-scratch",
+  "who": "TEO",
+  "text": "Ha! Did you see that? Not a scratch!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-beautiful-my-controls-now",
+  "who": "YOAKE",
+  "text": "Beautiful. My controls now.",
+  "how": "calm"
+ },
+ {
+  "id": "yoake-i-can-hold-her-still-in-a-storm-you-can-hit-things-tha",
+  "who": "YOAKE",
+  "text": "I can hold her still in a storm. You can hit things that move. Go and stand by the door.",
+  "how": "calm"
+ },
+ {
+  "id": "yoake-that-s-as-low-as-the-trees-let-me-go-follow-the-lamps-",
+  "who": "YOAKE",
+  "text": "That’s as low as the trees let me go. Follow the lamps. I’ll be above you.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-no-stars",
+  "who": "TEO",
+  "text": "No stars.",
+  "how": "low"
+ },
+ {
+  "id": "rin-those-used-to-be-stars",
+  "who": "RIN",
+  "text": "Those used to be stars.",
+  "how": "low"
+ },
+ {
+  "id": "teo-every-gate-has-a-name-on-it-these-are-people",
+  "who": "TEO",
+  "text": "Every gate has a name on it. These are people.",
+  "how": "low"
+ },
+ {
+  "id": "rin-four-hundred-and-twelve-of-them-so-nobody-gets-lost",
+  "who": "RIN",
+  "text": "Four hundred and twelve of them. So nobody gets lost.",
+  "how": "low"
+ },
+ {
+  "id": "teo-this-one-says-rin-there-s-no-year-on-it",
+  "who": "TEO",
+  "text": "This one says Rin. There’s no year on it.",
+  "how": "low"
+ },
+ {
+  "id": "rin-he-was-waiting-to-fill-it-in",
+  "who": "RIN",
+  "text": "He was waiting to fill it in.",
+  "how": "low"
+ },
+ {
+  "id": "rin-follow-the-red-gates-he-said",
+  "who": "RIN",
+  "text": "Follow the red gates, he said.",
+  "how": "low"
+ },
+ {
+  "id": "sota-that-s-far-enough-hands-where-the-lamp-can-see-them",
+  "who": "SOTA",
+  "text": "That’s far enough. Hands where the lamp can see them.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-we-re-looking-for-sota-kurosawa-twenty-four-about-this-t",
+  "who": "RIN",
+  "text": "We’re looking for Sota Kurosawa. Twenty-four. About this tall. Never on time.",
+  "how": ""
+ },
+ {
+  "id": "rin-he-s-my-little-brother",
+  "who": "RIN",
+  "text": "He’s my little brother.",
+  "how": "low"
+ },
+ {
+  "id": "sota-nee-san",
+  "who": "SOTA",
+  "text": "Nee-san.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-it-s-been-three-days-sota",
+  "who": "RIN",
+  "text": "It’s been three days, Sota.",
+  "how": "low"
+ },
+ {
+  "id": "sota-i-stopped-counting-your-birthdays-when-i-got-older-than",
+  "who": "SOTA",
+  "text": "I stopped counting your birthdays when I got older than you.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-you-got-old",
+  "who": "RIN",
+  "text": "You got old.",
+  "how": "low"
+ },
+ {
+  "id": "sota-you-got-here",
+  "who": "SOTA",
+  "text": "You got here.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-i-m-teo-i-m-also-here",
+  "who": "TEO",
+  "text": "I’m Teo. I’m also here.",
+  "how": ""
+ },
+ {
+  "id": "sota-come-in-the-kettle-s-been-on-for-eleven-years",
+  "who": "SOTA",
+  "text": "Come in. The kettle’s been on for eleven years.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "rin-it-s-a-calibration-tool-brandt-says-it-sets-the-machine-",
+  "who": "RIN",
+  "text": "It’s a calibration tool. Brandt says it sets the machine right.",
+  "how": ""
+ },
+ {
+  "id": "sota-brandt-told-you-that",
+  "who": "SOTA",
+  "text": "Brandt told you that.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "sota-then-look-at-what-you-ve-been-carrying",
+  "who": "SOTA",
+  "text": "Then look at what you’ve been carrying.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-that-s-an-egg",
+  "who": "RIN",
+  "text": "That’s an egg.",
+  "how": "low"
+ },
+ {
+  "id": "sota-it-s-her-egg-she-was-never-hunting-you-she-s-been-follo",
+  "who": "SOTA",
+  "text": "It’s her egg. She was never hunting you. She’s been following her child.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "sota-the-line-never-made-power-it-borrowed-time-from-back-th",
+  "who": "SOTA",
+  "text": "The Line never made power. It borrowed time from back there, and sold it to us as light. Everything it took goes on a bill. At 3:14, the bill came.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "teo-i-flew-it-out-that-case-kyoto-to-tokyo-six-hours-before-",
+  "who": "TEO",
+  "text": "I flew it out. That case. Kyoto to Tokyo, six hours before it happened. I signed for it, and I never asked.",
+  "how": "low"
+ },
+ {
+  "id": "rin-how-long-have-you-known",
+  "who": "RIN",
+  "text": "How long have you known?",
+  "how": "low"
+ },
+ {
+  "id": "teo-since-she-looked-at-it-and-not-at-me",
+  "who": "TEO",
+  "text": "Since she looked at it, and not at me.",
+  "how": "low"
+ },
+ {
+  "id": "sota-i-was-the-one-who-pressed-stop-eleven-years-i-thought-t",
+  "who": "SOTA",
+  "text": "I was the one who pressed stop. Eleven years, I thought this was my hand.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-i-told-you-to-take-that-job",
+  "who": "RIN",
+  "text": "I told you to take that job.",
+  "how": "low"
+ },
+ {
+  "id": "sota-three-anchors-hold-us-here-osaka-let-go-tonight-i-felt-",
+  "who": "SOTA",
+  "text": "Three anchors hold us here. Osaka let go tonight, I felt it. Kyoto is under our feet.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "rin-then-we-give-it-back-all-of-it",
+  "who": "RIN",
+  "text": "Then we give it back. All of it.",
+  "how": "low"
+ },
+ {
+  "id": "sota-it-takes-two-people-i-only-ever-had-the-one",
+  "who": "SOTA",
+  "text": "It takes two people. I only ever had the one.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-which-switch",
+  "who": "RIN",
+  "text": "Which switch?",
+  "how": ""
+ },
+ {
+  "id": "sota-the-big-one",
+  "who": "SOTA",
+  "text": "The big one.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "sota-second-anchor-holding",
+  "who": "SOTA",
+  "text": "Second anchor. Holding.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "rin-two-down-tokyo",
+  "who": "RIN",
+  "text": "Two down. Tokyo.",
+  "how": "low"
+ },
+ {
+  "id": "sota-you-sound-like-mum",
+  "who": "SOTA",
+  "text": "You sound like Mum.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "hale-thank-you-ms-kurosawa-please-leave-the-case-where-it-is",
+  "who": "HALE",
+  "text": "Thank you, Ms. Kurosawa. Please leave the case where it is.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "rin-who-is-that",
+  "who": "RIN",
+  "text": "Who is that?",
+  "how": "low"
+ },
+ {
+  "id": "sota-that-s-conrad-hale-the-man-who-told-me-to-press-start",
+  "who": "SOTA",
+  "text": "That’s Conrad Hale. The man who told me to press start.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-rin-turn-around-slowly",
+  "who": "TEO",
+  "text": "Rin. Turn around. Slowly.",
+  "how": "low"
+ },
+ {
+  "id": "rin-brachiosaurus-teo-it-s-a-whole-family",
+  "who": "RIN",
+  "text": "Brachiosaurus. Teo... it’s a whole family.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-i-count-eleven-they-come-past-every-morning-i-never-to",
+  "who": "YOAKE",
+  "text": "I count eleven. They come past every morning. I never told anyone.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-why-not",
+  "who": "TEO",
+  "text": "Why not?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-nobody-asked",
+  "who": "YOAKE",
+  "text": "Nobody asked.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-rin-what-are-you-doing",
+  "who": "TEO",
+  "text": "Rin. What are you doing?",
+  "how": "low"
+ },
+ {
+  "id": "rin-saying-good-morning",
+  "who": "RIN",
+  "text": "Saying good morning.",
+  "how": "low"
+ },
+ {
+  "id": "teo-where-are-they-all-going",
+  "who": "TEO",
+  "text": "Where are they all going?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-west-the-same-way-as-you",
+  "who": "YOAKE",
+  "text": "West. The same way as you.",
+  "how": "calm"
+ },
+ {
+  "id": "yoake-the-air-has-two-weathers-in-it-i-can-t-hold-her",
+  "who": "YOAKE",
+  "text": "The air has two weathers in it. I can’t hold her!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-there-the-hospital-roof-jump",
+  "who": "YOAKE",
+  "text": "There. The hospital roof. Jump!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-yoake-what-about-you",
+  "who": "TEO",
+  "text": "Yoake! What about you?",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-somebody-has-to-put-her-down-where-you-aren-t",
+  "who": "YOAKE",
+  "text": "Somebody has to put her down where you aren’t!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-the-lights-are-on-everybody-s-home",
+  "who": "TEO",
+  "text": "The lights are on. Everybody’s home.",
+  "how": "low"
+ },
+ {
+  "id": "rin-that-s-not-now-that-s-the-night-it-happened",
+  "who": "RIN",
+  "text": "That’s not now. That’s the night it happened.",
+  "how": "low"
+ },
+ {
+  "id": "rin-yoake-yoake-answer-me",
+  "who": "RIN",
+  "text": "Yoake? Yoake, answer me.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-still-here-i-ve-walked-home-from-worse",
+  "who": "YOAKE",
+  "text": "Still here. I’ve walked home from worse.",
+  "how": "calm"
+ },
+ {
+  "id": "hale-you-are-carrying-company-property-ms-kurosawa-my-courie",
+  "who": "HALE",
+  "text": "You are carrying company property, Ms. Kurosawa. My couriers will collect it.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "teo-so-that-s-where-it-all-comes-up",
+  "who": "TEO",
+  "text": "So that’s where it all comes up.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-walk-between-the-little-ones-nothing-hunts-in-there-i-",
+  "who": "YOAKE",
+  "text": "Walk between the little ones. Nothing hunts in there. I never found out why.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-it-s-standing-on-the-third-anchor",
+  "who": "RIN",
+  "text": "It’s standing on the third anchor.",
+  "how": "low"
+ },
+ {
+  "id": "sota-that-s-the-one-that-nails-the-city-down-be-nice-to-it",
+  "who": "SOTA",
+  "text": "That’s the one that nails the city down. Be nice to it.",
+  "how": "low"
+ },
+ {
+  "id": "teo-nobody-say-it-s-quiet",
+  "who": "TEO",
+  "text": "Nobody say it’s quiet.",
+  "how": "low"
+ },
+ {
+  "id": "sota-pull-them-together-and-don-t-let-go-it-only-holds-while",
+  "who": "SOTA",
+  "text": "Pull them together, and don’t let go! It only holds while somebody’s holding it!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-on-three",
+  "who": "RIN",
+  "text": "On three.",
+  "how": ""
+ },
+ {
+  "id": "teo-on-three-or-after-three",
+  "who": "TEO",
+  "text": "On three, or after three?",
+  "how": ""
+ },
+ {
+  "id": "rin-teo",
+  "who": "RIN",
+  "text": "Teo!",
+  "how": ""
+ },
+ {
+  "id": "sota-third-anchor-that-s-all-three",
+  "who": "SOTA",
+  "text": "Third anchor! That’s all three!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-great-now-how-do-we-leave",
+  "who": "TEO",
+  "text": "Great! Now how do we leave?",
+  "how": ""
+ },
+ {
+  "id": "yoake-r-you-don-t-stay-i-do",
+  "who": "YOAKE:R",
+  "text": "You don’t stay. I do.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-rin-that-s-you",
+  "who": "TEO",
+  "text": "Rin. That’s you.",
+  "how": "low"
+ },
+ {
+  "id": "rin-that-s-not-possible",
+  "who": "RIN",
+  "text": "That’s not possible.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-r-the-radio-changes-the-voice-you-d-have-known-me-in-o",
+  "who": "YOAKE:R",
+  "text": "The radio changes the voice. You’d have known me in one word.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-r-eleven-years-ago-i-stood-at-that-handle-it-got-loud-",
+  "who": "YOAKE:R",
+  "text": "Eleven years ago I stood at that handle. It got loud. I let go, and we ran. And all of it started again.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-we-both-ran-then-where-am-i",
+  "who": "TEO",
+  "text": "We both ran? Then where am I?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-r-you-got-me-through-two-winters",
+  "who": "YOAKE:R",
+  "text": "You got me through two winters.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-r-it-takes-two-people-or-one-with-eleven-years-to-prac",
+  "who": "YOAKE:R",
+  "text": "It takes two people. Or one, with eleven years to practise knots. Give me the handle.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-yoake-isn-t-a-name",
+  "who": "RIN",
+  "text": "Yoake isn’t a name.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-r-it-means-daybreak-somebody-had-to-promise-one",
+  "who": "YOAKE:R",
+  "text": "It means daybreak. Somebody had to promise one.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-r-she-s-coming-down-run-and-this-time-run-forward",
+  "who": "YOAKE:R",
+  "text": "She’s coming down! Run! And this time, run forward!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "rin-sota-talk-to-me",
+  "who": "RIN",
+  "text": "Sota. Talk to me.",
+  "how": "low"
+ },
+ {
+  "id": "sota-all-three-are-holding-stability-nine-percent-the-rest-o",
+  "who": "SOTA",
+  "text": "All three are holding. Stability nine percent. The rest of it is in your case.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-still-holding-go-and-give-her-child-back",
+  "who": "YOAKE",
+  "text": "Still holding. Go and give her child back.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-she-s-here",
+  "who": "TEO",
+  "text": "She’s here.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-t-you-don-t-stay-i-do",
+  "who": "YOAKE:T",
+  "text": "You don’t stay. I do.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-teo-that-s-you",
+  "who": "RIN",
+  "text": "Teo. That’s you.",
+  "how": "low"
+ },
+ {
+  "id": "teo-that-s-not-possible",
+  "who": "TEO",
+  "text": "That’s not possible.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-t-the-radio-changes-the-voice-you-d-have-known-me-in-o",
+  "who": "YOAKE:T",
+  "text": "The radio changes the voice. You’d have known me in one word.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-t-eleven-years-ago-i-stood-at-that-handle-it-got-loud-",
+  "who": "YOAKE:T",
+  "text": "Eleven years ago I stood at that handle. It got loud. I let go, and we ran. And all of it started again.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-we-both-ran-then-where-am-i",
+  "who": "RIN",
+  "text": "We both ran? Then where am I?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-t-you-got-me-through-two-winters",
+  "who": "YOAKE:T",
+  "text": "You got me through two winters.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-t-it-takes-two-people-or-one-with-eleven-years-to-prac",
+  "who": "YOAKE:T",
+  "text": "It takes two people. Or one, with eleven years to practise knots. Give me the handle.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-yoake-isn-t-a-name",
+  "who": "TEO",
+  "text": "Yoake isn’t a name.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-t-it-means-daybreak-somebody-had-to-promise-one",
+  "who": "YOAKE:T",
+  "text": "It means daybreak. Somebody had to promise one.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-t-she-s-coming-down-run-and-this-time-run-forward",
+  "who": "YOAKE:T",
+  "text": "She’s coming down! Run! And this time, run forward!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "rin-she-s-here",
+  "who": "RIN",
+  "text": "She’s here.",
+  "how": "low"
+ },
+ {
+  "id": "teo-eleven-years-and-that-crossing-is-still-telling-people-w",
+  "who": "TEO",
+  "text": "Eleven years. And that crossing is still telling people when to walk.",
+  "how": "low"
+ },
+ {
+  "id": "sota-that-clock-runs-the-whole-exchange-two-triggers-hit-the",
+  "who": "SOTA",
+  "text": "That clock runs the whole exchange. Two triggers. Hit them in the same second, and it starts again.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-the-same-second-not-the-same-minute",
+  "who": "YOAKE",
+  "text": "The same second. Not the same minute.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-is-that-what-went-wrong-last-time",
+  "who": "TEO",
+  "text": "Is that what went wrong last time?",
+  "how": ""
+ },
+ {
+  "id": "yoake-one-of-the-things",
+  "who": "YOAKE",
+  "text": "One of the things.",
+  "how": "calm"
+ },
+ {
+  "id": "hale-you-have-brought-my-property-back-to-me-ms-kurosawa-all",
+  "who": "HALE",
+  "text": "You have brought my property back to me, Ms. Kurosawa. All it has to do now is stay broken.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "rin-first-the-egg-then-the-clock",
+  "who": "RIN",
+  "text": "First the egg. Then the clock.",
+  "how": "low"
+ },
+ {
+  "id": "teo-nobody-breathe",
+  "who": "TEO",
+  "text": "Nobody breathe.",
+  "how": "low"
+ },
+ {
+  "id": "rin-put-it-down-teo-if-she-wanted-us-dead-we-d-be-dead",
+  "who": "RIN",
+  "text": "Put it down, Teo. If she wanted us dead, we’d be dead.",
+  "how": "low"
+ },
+ {
+  "id": "rin-this-was-never-ours",
+  "who": "RIN",
+  "text": "This was never ours.",
+  "how": "low"
+ },
+ {
+  "id": "rin-she-walked-eleven-years-for-this",
+  "who": "RIN",
+  "text": "She walked eleven years for this.",
+  "how": "low"
+ },
+ {
+  "id": "teo-she-didn-t-even-look-back",
+  "who": "TEO",
+  "text": "She didn’t even look back.",
+  "how": "low"
+ },
+ {
+  "id": "rin-she-s-got-what-she-came-for",
+  "who": "RIN",
+  "text": "She’s got what she came for.",
+  "how": "low"
+ },
+ {
+  "id": "sota-it-s-running-but-it-doesn-t-know-which-day-it-belongs-t",
+  "who": "SOTA",
+  "text": "It’s running! But it doesn’t know which day it belongs to. You have to tell it!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-left-is-today-everyone-who-s-alive-comes-home-everyone-",
+  "who": "SOTA",
+  "text": "Left is today. Everyone who’s alive comes home. Everyone we lost stays lost.",
+  "how": "low"
+ },
+ {
+  "id": "sota-right-is-that-night-all-forty-one-thousand-live-and-ele",
+  "who": "SOTA",
+  "text": "Right is that night. All forty-one thousand live. And eleven years never happen. Nobody born in here is ever born.",
+  "how": "low"
+ },
+ {
+  "id": "rin-sota-what-do-you-want",
+  "who": "RIN",
+  "text": "Sota. What do you want?",
+  "how": "low"
+ },
+ {
+  "id": "sota-i-want-somebody-else-to-press-the-button-please",
+  "who": "SOTA",
+  "text": "I want somebody else to press the button. Please.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-it-s-3-15-i-ve-never-seen-3-15",
+  "who": "YOAKE",
+  "text": "It’s 3:15. I’ve never seen 3:15.",
+  "how": "low"
+ },
+ {
+  "id": "hale-please-stay-behind-the-line-these-people-are-confused-n",
+  "who": "HALE",
+  "text": "Please stay behind the line. These people are confused. Nothing has happened here.",
+  "how": "stage"
+ },
+ {
+  "id": "sota-four-hundred-and-twelve-witnesses-mr-hale-some-of-them-",
+  "who": "SOTA",
+  "text": "Four hundred and twelve witnesses, Mr. Hale. Some of them are seven years old.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "sota-start-with-them",
+  "who": "SOTA",
+  "text": "Start with them.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "yoake-r-i-always-knew-what-happened-next-now-i-don-t",
+  "who": "YOAKE:R",
+  "text": "I always knew what happened next. Now I don’t.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-good-me-neither",
+  "who": "RIN",
+  "text": "Good. Me neither.",
+  "how": "low"
+ },
+ {
+  "id": "teo-so-what-do-we-do-about-the-neighbours",
+  "who": "TEO",
+  "text": "So what do we do about the neighbours?",
+  "how": "low"
+ },
+ {
+  "id": "rin-same-as-always-we-say-good-morning",
+  "who": "RIN",
+  "text": "Same as always. We say good morning.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-t-i-always-knew-what-happened-next-now-i-don-t",
+  "who": "YOAKE:T",
+  "text": "I always knew what happened next. Now I don’t.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-good-me-neither",
+  "who": "TEO",
+  "text": "Good. Me neither.",
+  "how": "low"
+ },
+ {
+  "id": "hale-a-short-delay-ladies-and-gentlemen-the-line-will-not-op",
+  "who": "HALE",
+  "text": "A short delay, ladies and gentlemen. The Line will not open tonight.",
+  "how": "stage"
+ },
+ {
+  "id": "sota-y-nee-san-sorry-i-know-it-s-late-they-sent-us-all-home",
+  "who": "SOTA:Y",
+  "text": "Nee-san? Sorry, I know it’s late. They sent us all home.",
+  "how": ""
+ },
+ {
+  "id": "rin-say-that-again",
+  "who": "RIN",
+  "text": "Say that again.",
+  "how": "low"
+ },
+ {
+  "id": "sota-y-they-sent-us-home-wait-are-you-crying",
+  "who": "SOTA:Y",
+  "text": "They sent us home? Wait. Are you crying?",
+  "how": "low"
+ },
+ {
+  "id": "rin-no-tell-me-about-your-day",
+  "who": "RIN",
+  "text": "No. Tell me about your day.",
+  "how": "low"
+ },
+ {
+  "id": "teo-four-hundred-and-twelve-people-nobody-is-ever-going-to-k",
+  "who": "TEO",
+  "text": "Four hundred and twelve people. Nobody is ever going to know their names.",
+  "how": "low"
+ },
+ {
+  "id": "rin-we-know-them",
+  "who": "RIN",
+  "text": "We know them.",
+  "how": "low"
+ },
+ {
+  "id": "teo-which-day-is-it",
+  "who": "TEO",
+  "text": "Which day is it?",
+  "how": "low"
+ },
+ {
+  "id": "rin-both-you-don-t-hide-the-crack-you-fill-it-with-gold",
+  "who": "RIN",
+  "text": "Both. You don’t hide the crack. You fill it with gold.",
+  "how": "low"
+ },
+ {
+  "id": "sota-y-hello-who-is-this-this-is-my-number",
+  "who": "SOTA:Y",
+  "text": "Hello? Who is this? This is my number.",
+  "how": ""
+ },
+ {
+  "id": "sota-it-s-a-long-story-first-thing-don-t-take-the-job",
+  "who": "SOTA",
+  "text": "It’s a long story. First thing: don’t take the job.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "yoake-r-there-s-nobody-left-to-wait-for-what-do-people-do-af",
+  "who": "YOAKE:R",
+  "text": "There’s nobody left to wait for. What do people do after 3:15?",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-breakfast",
+  "who": "RIN",
+  "text": "Breakfast.",
+  "how": ""
+ },
+ {
+  "id": "yoake-t-there-s-nobody-left-to-wait-for-what-do-people-do-af",
+  "who": "YOAKE:T",
+  "text": "There’s nobody left to wait for. What do people do after 3:15?",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-breakfast",
+  "who": "TEO",
+  "text": "Breakfast.",
+  "how": ""
+ },
+ {
+  "id": "rin-teo-teo-where-are-you",
+  "who": "RIN",
+  "text": "Teo? Teo, where are you?",
+  "how": "low"
+ },
+ {
+  "id": "rin-it-happened-all-of-it-it-just-hasn-t-happened-yet",
+  "who": "RIN",
+  "text": "It happened. All of it. It just hasn’t happened yet.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-if-anybody-ever-hears-this-don-t-trust-the-clocks",
+  "who": "YOAKE",
+  "text": "If anybody ever hears this... don’t trust the clocks.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-my-name-is-call-me-yoake",
+  "who": "YOAKE",
+  "text": "My name is... call me Yoake.",
+  "how": "low"
+ },
+ {
+  "id": "teo-rin-rin-where-are-you",
+  "who": "TEO",
+  "text": "Rin? Rin, where are you?",
+  "how": "low"
+ },
+ {
+  "id": "teo-it-happened-all-of-it-it-just-hasn-t-happened-yet",
+  "who": "TEO",
+  "text": "It happened. All of it. It just hasn’t happened yet.",
+  "how": "low"
+ },
+ {
+  "id": "rin-every-clock-s-stopped-at-3-14-so-why-s-the-power-still-o",
+  "who": "RIN",
+  "text": "Every clock’s stopped at 3:14. So why’s the power still on?",
+  "how": "low"
+ },
+ {
+  "id": "teo-on-the-taxi-please-tell-me-that-s-a-statue",
+  "who": "TEO",
+  "text": "On the taxi. Please tell me that’s a statue.",
+  "how": "low"
+ },
+ {
+  "id": "rin-yeah-not-a-statue-watch-the-ring-when-it-closes-it-bites",
+  "who": "RIN",
+  "text": "Yeah, not a statue! Watch the ring. When it closes, it bites!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-hey-supply-cases-somebody-knew-we-were-coming",
+  "who": "TEO",
+  "text": "Hey, supply cases. Somebody knew we were coming.",
+  "how": ""
+ },
+ {
+  "id": "teo-hey-that-s-ours-get-your-own",
+  "who": "TEO",
+  "text": "Hey! That’s ours! Get your own!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-little-ones-don-t-let-them-swarm-you",
+  "who": "RIN",
+  "text": "Little ones! Don’t let them swarm you!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-that-chicken-just-stole-our-medkit-shoot-the-chicken",
+  "who": "TEO",
+  "text": "That chicken just stole our medkit! Shoot the chicken!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-uh-that-s-not-one-raptor",
+  "who": "TEO",
+  "text": "Uh, that’s not one raptor.",
+  "how": ""
+ },
+ {
+  "id": "rin-one-of-them-keeps-you-busy-the-rest-come-in-from-the-sid",
+  "who": "RIN",
+  "text": "One of them keeps you busy. The rest come in from the side.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-look-up-that-s-not-the-sun",
+  "who": "YOAKE",
+  "text": "Look up. That’s not the sun.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-wait-those-are-city-lights-that-s-home",
+  "who": "RIN",
+  "text": "Wait. Those are city lights. That’s home.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-it-s-a-door-and-something-just-flew-through-it",
+  "who": "YOAKE",
+  "text": "It’s a door. And something just flew through it.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-wings-above-us-look-up",
+  "who": "TEO",
+  "text": "Wings! Above us! Look up!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-rin-the-big-screen-it-just-turned-itself-on",
+  "who": "TEO",
+  "text": "Rin, the big screen. It just turned itself on.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-you-should-see-this-this-is-the-first-night",
+  "who": "YOAKE",
+  "text": "You should see this. This is the first night.",
+  "how": "calm"
+ },
+ {
+  "id": "yoake-left-now",
+  "who": "YOAKE",
+  "text": "Left! Now!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-behind-us-turn-around-turn-around",
+  "who": "TEO",
+  "text": "Behind us! Turn around, turn around!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-got-quiet-i-really-hate-it-when-it-gets-quiet",
+  "who": "TEO",
+  "text": "It got quiet. I really hate it when it gets quiet.",
+  "how": "low"
+ },
+ {
+  "id": "rin-they-re-waiting-for-her",
+  "who": "RIN",
+  "text": "They’re waiting for her.",
+  "how": "low"
+ },
+ {
+  "id": "rin-that-s-the-leader-drop-her-and-the-rest-will-run",
+  "who": "RIN",
+  "text": "That’s the leader! Drop her, and the rest will run!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-they-re-leaving-wow-are-we-that-good",
+  "who": "TEO",
+  "text": "They’re leaving. Wow. Are we that good?",
+  "how": ""
+ },
+ {
+  "id": "rin-no-they-heard-something-bigger",
+  "who": "RIN",
+  "text": "No. They heard something bigger.",
+  "how": "low"
+ },
+ {
+  "id": "rin-their-skulls-are-like-concrete-go-for-the-neck",
+  "who": "RIN",
+  "text": "Their skulls are like concrete! Go for the neck!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-hold-on-that-s-akihabara-that-s-on-the-other-side-of-tow",
+  "who": "TEO",
+  "text": "Hold on. That’s Akihabara. That’s on the other side of town!",
+  "how": ""
+ },
+ {
+  "id": "yoake-the-city-came-through-in-pieces-they-landed-wherever-t",
+  "who": "YOAKE",
+  "text": "The city came through in pieces. They landed wherever they fit.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-they-re-coming-out-of-the-arcade",
+  "who": "TEO",
+  "text": "They’re coming out of the arcade!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-i-spent-every-paycheck-i-ever-had-on-this-street",
+  "who": "TEO",
+  "text": "I spent every paycheck I ever had on this street.",
+  "how": ""
+ },
+ {
+  "id": "rin-eleven-years-and-the-signs-still-flicker-somebody-s-feed",
+  "who": "RIN",
+  "text": "Eleven years, and the signs still flicker. Somebody’s feeding this place power.",
+  "how": "low"
+ },
+ {
+  "id": "rin-the-hard-heads-are-back-and-they-brought-raptors",
+  "who": "RIN",
+  "text": "The hard heads are back, and they brought raptors!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-got-quiet-again",
+  "who": "TEO",
+  "text": "It got quiet again.",
+  "how": "low"
+ },
+ {
+  "id": "rin-it-s-the-one-from-the-video-teo-don-t-move",
+  "who": "RIN",
+  "text": "It’s the one from the video. Teo, don’t move.",
+  "how": "low"
+ },
+ {
+  "id": "rin-carnotaurus-nope-wait-till-it-opens-its-mouth",
+  "who": "RIN",
+  "text": "Carnotaurus. Nope! Wait till it opens its mouth!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-did-we-did-we-just-win",
+  "who": "TEO",
+  "text": "Did we... did we just win?",
+  "how": ""
+ },
+ {
+  "id": "rin-no-that-call-was-bigger-a-lot-bigger-the-subway-now",
+  "who": "RIN",
+  "text": "No. That call was bigger. A lot bigger. The subway, now!",
+  "how": ""
+ },
+ {
+  "id": "teo-who-s-keeping-the-lights-on-down-here",
+  "who": "TEO",
+  "text": "Who’s keeping the lights on down here?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-the-machine-is-it-never-stopped",
+  "who": "YOAKE",
+  "text": "The machine is. It never stopped.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-they-re-in-the-water-watch-the-splashes",
+  "who": "RIN",
+  "text": "They’re in the water! Watch the splashes!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-teo-on-top-of-the-train",
+  "who": "RIN",
+  "text": "Teo. On top of the train.",
+  "how": "low"
+ },
+ {
+  "id": "teo-i-see-them-does-nobody-pay-for-a-ticket-anymore",
+  "who": "TEO",
+  "text": "I see them. Does nobody pay for a ticket anymore?",
+  "how": ""
+ },
+ {
+  "id": "rin-two-crests-dilophosaurus-stay-behind-something",
+  "who": "RIN",
+  "text": "Two crests. Dilophosaurus. Stay behind something.",
+  "how": "low"
+ },
+ {
+  "id": "teo-it-spat-at-me-since-when-do-dinosaurs-spit",
+  "who": "TEO",
+  "text": "It spat at me! Since when do dinosaurs spit?",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-no-fossil-ever-mentioned-it-i-m-taking-notes",
+  "who": "YOAKE",
+  "text": "No fossil ever mentioned it. I’m taking notes.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-taste-that-salt-teo-this-is-sea-water",
+  "who": "RIN",
+  "text": "Taste that? Salt. Teo, this is sea water.",
+  "how": ""
+ },
+ {
+  "id": "yoake-the-crack-opened-under-the-bay-you-re-looking-at-a-sea",
+  "who": "YOAKE",
+  "text": "The crack opened under the bay. You’re looking at a sea that dried up long before us.",
+  "how": "calm"
+ },
+ {
+  "id": "sota-if-you-can-hear-this-go-west-osaka-first-and-rin-i-m-so",
+  "who": "SOTA",
+  "text": "If you can hear this, go west. Osaka first. And Rin... I’m sorry it took so long.",
+  "how": "low"
+ },
+ {
+  "id": "rin-he-knew-i-d-come",
+  "who": "RIN",
+  "text": "He knew I’d come.",
+  "how": "low"
+ },
+ {
+  "id": "teo-eleven-years-in-the-rain-and-it-starts-first-time-who-bu",
+  "who": "TEO",
+  "text": "Eleven years in the rain, and it starts first time. Who built this thing?",
+  "how": ""
+ },
+ {
+  "id": "yoake-it-s-a-very-good-car",
+  "who": "YOAKE",
+  "text": "It’s a very good car.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-raptors-on-the-road-get-on-the-guns",
+  "who": "RIN",
+  "text": "Raptors on the road! Get on the guns!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-short-bursts-please-the-barrels-need-to-cool",
+  "who": "YOAKE",
+  "text": "Short bursts, please. The barrels need to cool.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-they-re-giving-up-ha-they-re-why-are-they-giving-up",
+  "who": "TEO",
+  "text": "They’re giving up! Ha! They’re... why are they giving up?",
+  "how": ""
+ },
+ {
+  "id": "rin-because-something-s-coming-up-behind-them",
+  "who": "RIN",
+  "text": "Because something’s coming up behind them.",
+  "how": "low"
+ },
+ {
+  "id": "teo-that-s-not-an-animal-that-s-a-tank",
+  "who": "TEO",
+  "text": "That’s not an animal, that’s a tank!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-hit-the-front-legs-make-it-stumble",
+  "who": "RIN",
+  "text": "Hit the front legs! Make it stumble!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-yes-go-home-go-eat-a-bush",
+  "who": "TEO",
+  "text": "Yes! Go home! Go eat a bush!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-small-problem-the-road-ends-in-six-hundred-metres",
+  "who": "YOAKE",
+  "text": "Small problem. The road ends in six hundred metres.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-then-stop-the-car",
+  "who": "TEO",
+  "text": "Then stop the car!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-if-i-stop-you-get-eaten-i-did-the-maths",
+  "who": "YOAKE",
+  "text": "If I stop, you get eaten. I did the maths.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-it-s-back-yoake-tell-me-this-thing-can-jump",
+  "who": "RIN",
+  "text": "It’s back! Yoake, tell me this thing can jump!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-hold-on-to-something",
+  "who": "YOAKE",
+  "text": "Hold on to something.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-we-just-jumped-an-army-car-over-a-hole-in-tokyo",
+  "who": "TEO",
+  "text": "We just jumped an army car. Over a hole. In Tokyo.",
+  "how": ""
+ },
+ {
+  "id": "rin-it-wasn-t-hunting-us-it-was-running",
+  "who": "RIN",
+  "text": "It wasn’t hunting us. It was running.",
+  "how": "low"
+ },
+ {
+  "id": "teo-from-what",
+  "who": "TEO",
+  "text": "From what?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-hold-on-i-m-braking-this-is-as-far-as-the-road-goes",
+  "who": "YOAKE",
+  "text": "Hold on, I’m braking. This is as far as the road goes.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-okay-i-ll-admit-it-that-s-the-prettiest-thing-i-ve-seen-",
+  "who": "TEO",
+  "text": "Okay, I’ll admit it. That’s the prettiest thing I’ve seen in three days.",
+  "how": "low"
+ },
+ {
+  "id": "rin-long-necks-off-the-bow-hold-your-fire",
+  "who": "RIN",
+  "text": "Long necks, off the bow. Hold your fire.",
+  "how": "low"
+ },
+ {
+  "id": "teo-wasn-t-gonna-hi-guys",
+  "who": "TEO",
+  "text": "Wasn’t gonna. Hi, guys!",
+  "how": ""
+ },
+ {
+  "id": "yoake-you-re-crossing-shibaura-those-are-rooftops-under-you-",
+  "who": "YOAKE",
+  "text": "You’re crossing Shibaura. Those are rooftops under you, so I’m taking it slow.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-then-what-s-that-that-s-not-a-rooftop-rooftops-don-t-tur",
+  "who": "TEO",
+  "text": "Then what’s that? That’s not a rooftop. Rooftops don’t turn around.",
+  "how": "low"
+ },
+ {
+  "id": "teo-it-swims-and-it-walks-oh-come-on",
+  "who": "TEO",
+  "text": "It swims and it walks? Oh, come on!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-spinosaurus-when-it-stands-up-hit-the-throat",
+  "who": "RIN",
+  "text": "Spinosaurus! When it stands up, hit the throat!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-engine-s-back-hold-on-i-m-taking-you-under-the-bridge",
+  "who": "YOAKE",
+  "text": "Engine’s back. Hold on, I’m taking you under the bridge.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-yoake-that-sky-s-turning-black",
+  "who": "RIN",
+  "text": "Yoake, that sky’s turning black.",
+  "how": ""
+ },
+ {
+  "id": "yoake-that-s-not-weather-that-s-the-crack-breathing-in",
+  "who": "YOAKE",
+  "text": "That’s not weather. That’s the crack, breathing in.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-pteranodons-they-re-riding-the-storm-front",
+  "who": "RIN",
+  "text": "Pteranodons! They’re riding the storm front!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-get-off-my-boat-you-flying-umbrellas",
+  "who": "TEO",
+  "text": "Get off my boat, you flying umbrellas!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-they-re-leaving-why-does-everything-keep-leaving",
+  "who": "TEO",
+  "text": "They’re leaving. Why does everything keep leaving?",
+  "how": ""
+ },
+ {
+  "id": "yoake-something-s-on-the-sonar-fifteen-metres-long-right-und",
+  "who": "YOAKE",
+  "text": "Something’s on the sonar. Fifteen metres long, right under you.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-right-under-us",
+  "who": "RIN",
+  "text": "Right under us?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-follow-the-dark-shape-shoot-when-the-mouth-opens",
+  "who": "YOAKE",
+  "text": "Follow the dark shape! Shoot when the mouth opens!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-did-we-get-it-tell-me-we-got-it",
+  "who": "TEO",
+  "text": "Did we get it? Tell me we got it.",
+  "how": ""
+ },
+ {
+  "id": "yoake-it-s-coming-up-get-down-get-down-now",
+  "who": "YOAKE",
+  "text": "It’s coming up. Get down! Get down now!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-jumped-over-the-boat-it-jumped-over-the-boat",
+  "who": "TEO",
+  "text": "It jumped over the boat! It jumped over the boat!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-port-side-it-s-coming-back-around",
+  "who": "RIN",
+  "text": "Port side! It’s coming back around!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-eat-this-you-overgrown-tadpole",
+  "who": "TEO",
+  "text": "Eat this, you overgrown tadpole!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-i-m-never-going-swimming-again-or-bathing",
+  "who": "TEO",
+  "text": "I’m never going swimming again. Or bathing.",
+  "how": ""
+ },
+ {
+  "id": "rin-look-at-the-shore-there-s-a-light-on",
+  "who": "RIN",
+  "text": "Look at the shore. There’s a light on.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-someone-s-been-keeping-it-lit-for-eleven-years-rin-i-t",
+  "who": "YOAKE",
+  "text": "Someone’s been keeping it lit for eleven years. Rin, I think it’s for you.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-eleven-years-and-it-still-smells-like-fish",
+  "who": "TEO",
+  "text": "Eleven years, and it still smells like fish.",
+  "how": ""
+ },
+ {
+  "id": "rin-the-dust-s-been-swept-people-come-through-here",
+  "who": "RIN",
+  "text": "The dust’s been swept. People come through here.",
+  "how": "low"
+ },
+ {
+  "id": "teo-shoplifters-eleven-o-clock-and-one-o-clock-and-all-the-o",
+  "who": "TEO",
+  "text": "Shoplifters! Eleven o’clock! And one o’clock! And all the o’clocks!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-they-ran-not-from-us-listen",
+  "who": "RIN",
+  "text": "They ran. Not from us. Listen.",
+  "how": "low"
+ },
+ {
+  "id": "teo-is-the-building-shaking-or-is-that-me",
+  "who": "TEO",
+  "text": "Is the building shaking, or is that me?",
+  "how": "low"
+ },
+ {
+  "id": "rin-stegosaurus-it-s-only-grazing-slowly-teo",
+  "who": "RIN",
+  "text": "Stegosaurus. It’s only grazing. Slowly, Teo.",
+  "how": "low"
+ },
+ {
+  "id": "teo-i-am-being-slow-i-am-being-so-slow",
+  "who": "TEO",
+  "text": "I am being slow. I am being so slow.",
+  "how": "low"
+ },
+ {
+  "id": "rin-the-roof-s-coming-down-on-it-it-thinks-that-was-us",
+  "who": "RIN",
+  "text": "The roof’s coming down on it. It thinks that was us!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-when-the-plates-turn-red-get-down-then-hit-the-tail",
+  "who": "TEO",
+  "text": "When the plates turn red, get down! Then hit the tail!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-six-tonnes-and-a-brain-like-a-walnut-you-can-t-reason-",
+  "who": "YOAKE",
+  "text": "Six tonnes, and a brain like a walnut. You can’t reason with it.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-i-just-got-beaten-up-by-a-salad-eater",
+  "who": "TEO",
+  "text": "I just got beaten up by a salad eater.",
+  "how": ""
+ },
+ {
+  "id": "rin-let-it-go-it-was-here-first",
+  "who": "RIN",
+  "text": "Let it go. It was here first.",
+  "how": ""
+ },
+ {
+  "id": "teo-rin-the-board-by-the-gate-that-s-your-name",
+  "who": "TEO",
+  "text": "Rin. The board, by the gate. That’s your name.",
+  "how": "low"
+ },
+ {
+  "id": "rin-that-s-his-handwriting-he-still-can-t-draw-a-straight-li",
+  "who": "RIN",
+  "text": "That’s his handwriting. He still can’t draw a straight line.",
+  "how": "low"
+ },
+ {
+  "id": "sota-rin-if-you-re-reading-that-follow-the-red-gates-i-ll-pu",
+  "who": "SOTA",
+  "text": "Rin? If you’re reading that... follow the red gates. I’ll put the kettle on.",
+  "how": "low"
+ },
+ {
+  "id": "teo-so-that-s-what-chased-the-salad-eater-in-here",
+  "who": "TEO",
+  "text": "So that’s what chased the salad eater in here.",
+  "how": "low"
+ },
+ {
+  "id": "rin-allosaurus-we-re-standing-between-it-and-its-dinner",
+  "who": "RIN",
+  "text": "Allosaurus. We’re standing between it and its dinner.",
+  "how": "low"
+ },
+ {
+  "id": "rin-see-the-red-on-its-throat-aim-there",
+  "who": "RIN",
+  "text": "See the red on its throat? Aim there!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-it-swings-its-skull-like-an-axe-do-not-be-the-firewood",
+  "who": "YOAKE",
+  "text": "It swings its skull like an axe. Do not be the firewood.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-four-hundred-and-twelve-people-and-they-kept-a-light-on-",
+  "who": "TEO",
+  "text": "Four hundred and twelve people. And they kept a light on for you.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-she-s-made-it-ashore-you-should-start-walking",
+  "who": "YOAKE",
+  "text": "She’s made it ashore. You should start walking.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-thirty-seconds-i-flew-it-for-thirty-seconds-and-you-took",
+  "who": "TEO",
+  "text": "Thirty seconds. I flew it for thirty seconds, and you took it away from me.",
+  "how": ""
+ },
+ {
+  "id": "yoake-you-shoot-better-than-you-land",
+  "who": "YOAKE",
+  "text": "You shoot better than you land.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-up-on-those-roofs-every-one-of-them-has-a-nest",
+  "who": "RIN",
+  "text": "Up on those roofs. Every one of them has a nest.",
+  "how": "low"
+ },
+ {
+  "id": "teo-here-they-come-left-side-all-of-them",
+  "who": "TEO",
+  "text": "Here they come! Left side, all of them!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-i-ll-hold-her-level-mostly",
+  "who": "YOAKE",
+  "text": "I’ll hold her level. Mostly.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-they-broke-off-things-only-break-off-when-something-wors",
+  "who": "TEO",
+  "text": "They broke off. Things only break off when something worse shows up.",
+  "how": ""
+ },
+ {
+  "id": "yoake-radar-has-an-aircraft-ten-metres-across-it-s-flapping",
+  "who": "YOAKE",
+  "text": "Radar has an aircraft. Ten metres across. It’s flapping.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-that-was-no-aircraft",
+  "who": "RIN",
+  "text": "That was no aircraft.",
+  "how": "low"
+ },
+ {
+  "id": "rin-quetzalcoatlus-watch-the-lightning-it-shows-you-the-shad",
+  "who": "RIN",
+  "text": "Quetzalcoatlus! Watch the lightning, it shows you the shadow!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-the-wings-a-torn-sail-can-t-climb",
+  "who": "YOAKE",
+  "text": "The wings. A torn sail can’t climb.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-did-it-just-take-a-piece-of-our-engine",
+  "who": "TEO",
+  "text": "Did it just take a piece of our engine?",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-a-small-piece-i-m-putting-you-low-by-naniwa-tower",
+  "who": "YOAKE",
+  "text": "A small piece. I’m putting you low, by Naniwa Tower.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-that-s-on-every-postcard-of-osaka-what-s-that-on-top-of-",
+  "who": "TEO",
+  "text": "That’s on every postcard of Osaka. What’s that on top of it?",
+  "how": ""
+ },
+ {
+  "id": "rin-a-nest-we-ve-been-circling-its-nest",
+  "who": "RIN",
+  "text": "A nest. We’ve been circling its nest.",
+  "how": "low"
+ },
+ {
+  "id": "rin-it-won-t-stop-until-we-re-gone-yoake-take-us-round",
+  "who": "RIN",
+  "text": "It won’t stop until we’re gone! Yoake, take us round!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-s-as-big-as-a-plane-and-it-s-got-a-spear-for-a-face",
+  "who": "TEO",
+  "text": "It’s as big as a plane, and it’s got a spear for a face!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-hold-fire-it-s-going-back-to-its-eggs",
+  "who": "RIN",
+  "text": "Hold fire. It’s going back to its eggs.",
+  "how": "low"
+ },
+ {
+  "id": "teo-everything-that-was-hanging-in-the-air-just-fell-all-at-",
+  "who": "TEO",
+  "text": "Everything that was hanging in the air just fell. All at once.",
+  "how": ""
+ },
+ {
+  "id": "yoake-that-was-one-second-of-the-world-catching-up-we-don-t-",
+  "who": "YOAKE",
+  "text": "That was one second of the world, catching up. We don’t have many of those left.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-rin-on-the-mountain-red-gates-and-every-lamp-is-lit",
+  "who": "TEO",
+  "text": "Rin. On the mountain. Red gates, and every lamp is lit.",
+  "how": "low"
+ },
+ {
+  "id": "sota-i-can-hear-rotors-rin-tell-me-that-s-you",
+  "who": "SOTA",
+  "text": "I can hear rotors. Rin, tell me that’s you.",
+  "how": "low"
+ },
+ {
+  "id": "rin-put-the-kettle-on",
+  "who": "RIN",
+  "text": "Put the kettle on.",
+  "how": "low"
+ },
+ {
+  "id": "rin-fresh-footprints-small-ones-they-let-children-play-out-h",
+  "who": "RIN",
+  "text": "Fresh footprints. Small ones. They let children play out here.",
+  "how": "low"
+ },
+ {
+  "id": "teo-then-why-did-they-stop",
+  "who": "TEO",
+  "text": "Then why did they stop?",
+  "how": "low"
+ },
+ {
+  "id": "sota-you-should-be-at-the-fox-shrine-by-now-don-t-stop-there",
+  "who": "SOTA",
+  "text": "You should be at the fox shrine by now. Don’t stop there.",
+  "how": "low"
+ },
+ {
+  "id": "teo-we-ve-stopped-there",
+  "who": "TEO",
+  "text": "We’ve stopped there.",
+  "how": "low"
+ },
+ {
+  "id": "rin-on-the-shrine-and-in-the-trees-backs-together",
+  "who": "RIN",
+  "text": "On the shrine! And in the trees! Backs together!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-they-re-leaving-all-of-them-the-same-way",
+  "who": "TEO",
+  "text": "They’re leaving. All of them, the same way.",
+  "how": "low"
+ },
+ {
+  "id": "teo-rin-tell-me-that-s-a-tree",
+  "who": "TEO",
+  "text": "Rin. Tell me that’s a tree.",
+  "how": "low"
+ },
+ {
+  "id": "rin-trees-don-t-breathe-keep-walking-slowly",
+  "who": "RIN",
+  "text": "Trees don’t breathe. Keep walking. Slowly.",
+  "how": "low"
+ },
+ {
+  "id": "teo-she-walked-past-a-dozen-animals-she-could-eat",
+  "who": "TEO",
+  "text": "She walked past a dozen animals she could eat.",
+  "how": "low"
+ },
+ {
+  "id": "rin-she-isn-t-hungry-she-s-following-us-she-has-been-since-t",
+  "who": "RIN",
+  "text": "She isn’t hungry. She’s following us. She has been since Tokyo.",
+  "how": "low"
+ },
+ {
+  "id": "teo-what-if-it-s-the-case",
+  "who": "TEO",
+  "text": "What if it’s the case?",
+  "how": "low"
+ },
+ {
+  "id": "rin-it-s-a-calibration-tool-teo",
+  "who": "RIN",
+  "text": "It’s a calibration tool, Teo.",
+  "how": ""
+ },
+ {
+  "id": "teo-yeah",
+  "who": "TEO",
+  "text": "Yeah.",
+  "how": "low"
+ },
+ {
+  "id": "teo-something-s-knocking-the-bamboo-down-helmet-heads",
+  "who": "TEO",
+  "text": "Something’s knocking the bamboo down! Helmet heads!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-bamboo-hides-them-from-you-it-does-not-hide-you-from-t",
+  "who": "YOAKE",
+  "text": "Bamboo hides them from you. It does not hide you from them.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-walls-lamps-somebody-sharpened-all-that-bamboo",
+  "who": "TEO",
+  "text": "Walls. Lamps. Somebody sharpened all that bamboo.",
+  "how": "low"
+ },
+ {
+  "id": "rin-four-hundred-and-twelve-people-safety-on-teo",
+  "who": "RIN",
+  "text": "Four hundred and twelve people. Safety on, Teo.",
+  "how": "low"
+ },
+ {
+  "id": "teo-do-we-knock",
+  "who": "TEO",
+  "text": "Do we knock?",
+  "how": "low"
+ },
+ {
+  "id": "sota-everybody-inside-lamps-out-she-hates-the-light-but-she-",
+  "who": "SOTA",
+  "text": "Everybody inside! Lamps out! She hates the light, but she loves what it shows her!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "rin-she-s-walking-the-wall-she-s-looking-for-the-door",
+  "who": "RIN",
+  "text": "She’s walking the wall. She’s looking for the door.",
+  "how": "low"
+ },
+ {
+  "id": "sota-over-the-wall-they-always-follow-her-in",
+  "who": "SOTA",
+  "text": "Over the wall! They always follow her in!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "rin-you-ve-got-a-gun-who-gave-you-a-gun",
+  "who": "RIN",
+  "text": "You’ve got a gun. Who gave you a gun?",
+  "how": "shout"
+ },
+ {
+  "id": "sota-i-m-thirty-five-rin-i-gave-me-a-gun",
+  "who": "SOTA",
+  "text": "I’m thirty-five, Rin! I gave me a gun!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "teo-can-you-two-do-this-while-reloading",
+  "who": "TEO",
+  "text": "Can you two do this while reloading?",
+  "how": "shout"
+ },
+ {
+  "id": "teo-she-s-gone-she-just-looked-at-us-and-left",
+  "who": "TEO",
+  "text": "She’s gone. She just looked at us, and left.",
+  "how": "low"
+ },
+ {
+  "id": "sota-she-was-not-looking-at-you-she-was-looking-at-that-open",
+  "who": "SOTA",
+  "text": "She was not looking at you. She was looking at that. Open it.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "sota-it-s-under-the-temple-the-line-needed-deep-rock-and-the",
+  "who": "SOTA",
+  "text": "It’s under the temple. The Line needed deep rock, and the monks needed a new roof.",
+  "how": "",
+  "near": true
+ },
+ {
+  "id": "teo-and-who-s-been-keeping-the-lights-on",
+  "who": "TEO",
+  "text": "And who’s been keeping the lights on?",
+  "how": ""
+ },
+ {
+  "id": "sota-me-mostly-something-moved-in-last-winter",
+  "who": "SOTA",
+  "text": "Me. Mostly. Something moved in last winter.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-define-something-that-s-a-lot-of-somethings",
+  "who": "TEO",
+  "text": "Define something! That’s a lot of somethings!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-eleven-years-and-you-never-once-called-me",
+  "who": "RIN",
+  "text": "Eleven years, and you never once called me!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-i-called-every-day-for-you-it-was-a-long-weekend",
+  "who": "SOTA",
+  "text": "I called every day! For you it was a long weekend!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "sota-that-one-is-the-something-it-sleeps-against-the-ring-th",
+  "who": "SOTA",
+  "text": "That one is the something. It sleeps against the ring. The ring is warm.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "teo-then-we-let-it-sleep",
+  "who": "TEO",
+  "text": "Then we let it sleep.",
+  "how": "low"
+ },
+ {
+  "id": "sota-too-late-bullets-bounce-off-its-back-wait-until-it-rear",
+  "who": "SOTA",
+  "text": "Too late. Bullets bounce off its back! Wait until it rears up, and hit the belly!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "rin-ankylosaurus-when-it-turns-its-side-to-you-get-down",
+  "who": "RIN",
+  "text": "Ankylosaurus! When it turns its side to you, get down!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-s-got-armour-on-its-eyelids-who-needs-armour-on-their",
+  "who": "TEO",
+  "text": "It’s got armour on its eyelids! Who needs armour on their eyelids?",
+  "how": "shout"
+ },
+ {
+  "id": "sota-please-do-not-let-it-hit-the-generators-i-fixed-those-b",
+  "who": "SOTA",
+  "text": "Please do not let it hit the generators! I fixed those by hand!",
+  "how": "shout",
+  "near": true
+ },
+ {
+  "id": "teo-there-s-a-hole-in-the-wall-now-i-vote-we-call-it-a-door",
+  "who": "TEO",
+  "text": "There’s a hole in the wall now. I vote we call it a door.",
+  "how": ""
+ },
+ {
+  "id": "sota-it-only-wanted-somewhere-warm-so-did-i",
+  "who": "SOTA",
+  "text": "It only wanted somewhere warm. So did I.",
+  "how": "low",
+  "near": true
+ },
+ {
+  "id": "rin-show-me-your-machine-sota",
+  "who": "RIN",
+  "text": "Show me your machine, Sota.",
+  "how": "low"
+ },
+ {
+  "id": "teo-we-ve-got-a-roof-no-helicopter-and-a-view-i-ve-had-worse",
+  "who": "TEO",
+  "text": "We’ve got a roof, no helicopter, and a view. I’ve had worse landings.",
+  "how": ""
+ },
+ {
+  "id": "rin-something-s-coming-up-the-side-of-the-building",
+  "who": "RIN",
+  "text": "Something’s coming up the side of the building.",
+  "how": "low"
+ },
+ {
+  "id": "teo-drones-when-the-red-light-finds-you-get-down",
+  "who": "TEO",
+  "text": "Drones! When the red light finds you, get down!",
+  "how": "shout"
+ },
+ {
+  "id": "hale-the-case-please-you-may-keep-the-city",
+  "who": "HALE",
+  "text": "The case, please. You may keep the city.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "rin-shoot-the-eye-they-re-blind-without-the-eye",
+  "who": "RIN",
+  "text": "Shoot the eye! They’re blind without the eye!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-he-sent-a-parcel-service-to-rob-us",
+  "who": "TEO",
+  "text": "He sent a parcel service to rob us.",
+  "how": ""
+ },
+ {
+  "id": "sota-it-s-getting-worse-on-my-side-the-lamps-burn-when-i-swi",
+  "who": "SOTA",
+  "text": "It’s getting worse on my side. The lamps burn when I switch them off.",
+  "how": "low"
+ },
+ {
+  "id": "rin-who-puts-a-bridge-up-here",
+  "who": "RIN",
+  "text": "Who puts a bridge up here?",
+  "how": ""
+ },
+ {
+  "id": "yoake-i-did-three-planks-a-year-don-t-look-down",
+  "who": "YOAKE",
+  "text": "I did. Three planks a year. Don’t look down.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-you-were-up-here-when",
+  "who": "TEO",
+  "text": "You were up here? When?",
+  "how": "low"
+ },
+ {
+  "id": "yoake-year-six-watch-the-pandas",
+  "who": "YOAKE",
+  "text": "Year six. Watch the pandas.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-over-the-edge-they-climbed-they-climbed-the-whole-buildi",
+  "who": "RIN",
+  "text": "Over the edge! They climbed! They climbed the whole building!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-why-is-that-panda-looking-at-me",
+  "who": "TEO",
+  "text": "Why is that panda looking at me?",
+  "how": "shout"
+ },
+ {
+  "id": "rin-stairs-sixty-floors-case-still-on-my-back",
+  "who": "RIN",
+  "text": "Stairs. Sixty floors. Case still on my back.",
+  "how": ""
+ },
+ {
+  "id": "teo-it-s-warm-i-can-feel-it-from-here",
+  "who": "TEO",
+  "text": "It’s warm. I can feel it from here.",
+  "how": "low"
+ },
+ {
+  "id": "rin-it-s-moving",
+  "who": "RIN",
+  "text": "It’s moving.",
+  "how": "low"
+ },
+ {
+  "id": "teo-who-are-the-little-guys",
+  "who": "TEO",
+  "text": "Who are the little guys?",
+  "how": "low"
+ },
+ {
+  "id": "rin-jizo-they-look-after-children-somebody-still-changes-the",
+  "who": "RIN",
+  "text": "Jizo. They look after children. Somebody still changes their hats.",
+  "how": "low"
+ },
+ {
+  "id": "teo-all-the-pinwheels-point-at-the-tower",
+  "who": "TEO",
+  "text": "All the pinwheels point at the tower.",
+  "how": "low"
+ },
+ {
+  "id": "sota-one-anchor-to-go-i-am-holding-kyoto-with-my-foot-a-chai",
+  "who": "SOTA",
+  "text": "One anchor to go. I am holding Kyoto with my foot, a chair and a prayer.",
+  "how": ""
+ },
+ {
+  "id": "rin-contact-in-the-dark-wait-for-the-next-day-then-shoot",
+  "who": "RIN",
+  "text": "Contact. In the dark, wait for the next day. Then shoot.",
+  "how": "low"
+ },
+ {
+  "id": "teo-i-had-him-then-somebody-turned-the-sun-off",
+  "who": "TEO",
+  "text": "I had him! Then somebody turned the sun off!",
+  "how": "shout"
+ },
+ {
+  "id": "yoake-they-are-as-blind-as-you-are-use-the-light",
+  "who": "YOAKE",
+  "text": "They are as blind as you are. Use the light.",
+  "how": "calm"
+ },
+ {
+  "id": "teo-look-at-the-ground-those-prints-are-deeper-than-hers",
+  "who": "TEO",
+  "text": "Look at the ground. Those prints are deeper than hers.",
+  "how": "low"
+ },
+ {
+  "id": "teo-please-say-that-s-her",
+  "who": "TEO",
+  "text": "Please say that’s her.",
+  "how": "low"
+ },
+ {
+  "id": "rin-no-she-walks-like-she-owns-the-place-that-one-came-to-ta",
+  "who": "RIN",
+  "text": "No. She walks like she owns the place. That one came to take it.",
+  "how": "low"
+ },
+ {
+  "id": "rin-giganotosaurus-the-throat-shoot-the-throat",
+  "who": "RIN",
+  "text": "Giganotosaurus! The throat! Shoot the throat!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-s-bigger-than-the-last-one-why-is-it-always-bigger-th",
+  "who": "TEO",
+  "text": "It’s bigger than the last one! Why is it always bigger than the last one?",
+  "how": "shout"
+ },
+ {
+  "id": "hale-do-carry-on-my-drones-prefer-you-busy",
+  "who": "HALE",
+  "text": "Do carry on. My drones prefer you busy.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "rin-it-s-limping-don-t-let-it-think",
+  "who": "RIN",
+  "text": "It’s limping! Don’t let it think!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-it-s-not-dead-it-just-remembered-somewhere-else-to-be",
+  "who": "TEO",
+  "text": "It’s not dead. It just remembered somewhere else to be.",
+  "how": ""
+ },
+ {
+  "id": "sota-rin-the-ring-is-under-the-tower-two-handles-twenty-metr",
+  "who": "SOTA",
+  "text": "Rin, the ring is under the tower! Two handles, twenty metres apart, and they both need somebody!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-then-who-carries-the-case-out",
+  "who": "RIN",
+  "text": "Then who carries the case out?",
+  "how": "low"
+ },
+ {
+  "id": "teo-left-side-is-sixty-seven-million-years-ago-right-side-is",
+  "who": "TEO",
+  "text": "Left side is sixty-seven million years ago. Right side is a Tuesday.",
+  "how": ""
+ },
+ {
+  "id": "yoake-they-will-come-through-on-both-sides-watch-the-line",
+  "who": "YOAKE",
+  "text": "They will come through on both sides. Watch the line.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-raptors-on-the-left-drones-on-the-right",
+  "who": "RIN",
+  "text": "Raptors on the left! Drones on the right!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-can-we-get-them-to-shoot-each-other",
+  "who": "TEO",
+  "text": "Can we get them to shoot each other?",
+  "how": "shout"
+ },
+ {
+  "id": "hale-do-be-careful-with-the-buildings-they-are-about-to-be-p",
+  "who": "HALE",
+  "text": "Do be careful with the buildings. They are about to be priceless.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "sota-hale-is-pulling-from-the-tokyo-side-he-s-trying-to-lock",
+  "who": "SOTA",
+  "text": "Hale is pulling from the Tokyo side. He’s trying to lock the exchange!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-lock-it-how",
+  "who": "TEO",
+  "text": "Lock it how?",
+  "how": "low"
+ },
+ {
+  "id": "sota-for-good-half-a-city-in-the-past-sending-back-power-for",
+  "who": "SOTA",
+  "text": "For good. Half a city in the past, sending back power. Forever.",
+  "how": "low"
+ },
+ {
+  "id": "rin-then-we-don-t-let-him-lock-it",
+  "who": "RIN",
+  "text": "Then we don’t let him lock it!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-horns-the-mean-one-with-the-horns",
+  "who": "TEO",
+  "text": "Horns! The mean one with the horns!",
+  "how": "shout"
+ },
+ {
+  "id": "hale-you-are-fighting-for-a-night-that-was-already-lost-i-am",
+  "who": "HALE",
+  "text": "You are fighting for a night that was already lost. I am offering you a business.",
+  "how": "calm",
+  "radio": true
+ },
+ {
+  "id": "teo-it-went-quiet-why-did-everything-run-away",
+  "who": "TEO",
+  "text": "It went quiet. Why did everything run away?",
+  "how": "low"
+ },
+ {
+  "id": "rin-because-somebody-bigger-is-coming-home",
+  "who": "RIN",
+  "text": "Because somebody bigger is coming home.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-she-s-here-whatever-you-do-don-t-turn-your-back-on-her",
+  "who": "YOAKE",
+  "text": "She’s here. Whatever you do, don’t turn your back on her.",
+  "how": "calm"
+ },
+ {
+  "id": "rin-back-up-keep-shooting-go-for-the-snout",
+  "who": "RIN",
+  "text": "Back up! Keep shooting! Go for the snout!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-we-came-to-give-it-back-does-she-know-we-came-to-give-it",
+  "who": "TEO",
+  "text": "We came to give it back! Does she know we came to give it back?",
+  "how": "shout"
+ },
+ {
+  "id": "rin-would-you-stop-and-ask",
+  "who": "RIN",
+  "text": "Would you stop and ask?",
+  "how": "shout"
+ },
+ {
+  "id": "sota-the-bill-is-paid-the-clock-is-yours-nee-san",
+  "who": "SOTA",
+  "text": "The bill is paid. The clock is yours, Nee-san.",
+  "how": "low"
+ },
+ {
+  "id": "teo-on-three",
+  "who": "TEO",
+  "text": "On three?",
+  "how": ""
+ },
+ {
+  "id": "rin-on-three-not-after-three",
+  "who": "RIN",
+  "text": "On three. Not after three.",
+  "how": ""
+ },
+ {
+  "id": "sota-both-triggers-in-the-same-second",
+  "who": "SOTA",
+  "text": "Both triggers! In the same second!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-left-and-right-together-not-one-after-the-other",
+  "who": "SOTA",
+  "text": "Left and right, together! Not one after the other!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-i-m-down",
+  "who": "RIN",
+  "text": "I’m down!",
+  "how": "shout"
+ },
+ {
+  "id": "teo-i-m-down",
+  "who": "TEO",
+  "text": "I’m down!",
+  "how": "shout"
+ },
+ {
+  "id": "rin-see-not-everything-in-here-wants-to-eat-us",
+  "who": "RIN",
+  "text": "See? Not everything in here wants to eat us.",
+  "how": ""
+ },
+ {
+  "id": "teo-okay-that-one-s-on-me",
+  "who": "TEO",
+  "text": "Okay. That one’s on me.",
+  "how": "low"
+ },
+ {
+  "id": "rin-okay-that-one-s-on-me",
+  "who": "RIN",
+  "text": "Okay. That one’s on me.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-she-s-stopped-guns-down-both-of-you-don-t-shoot",
+  "who": "YOAKE",
+  "text": "She’s stopped. Guns down, both of you. Don’t shoot.",
+  "how": "low"
+ },
+ {
+  "id": "yoake-no-hold-your-fire-let-her-look-at-you",
+  "who": "YOAKE",
+  "text": "No! Hold your fire! Let her look at you!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-that-was-close-again-and-together",
+  "who": "SOTA",
+  "text": "That was close. Again, and together!",
+  "how": "shout"
+ },
+ {
+  "id": "sota-wait-there-s-a-third-light-in-the-crack-itself",
+  "who": "SOTA",
+  "text": "Wait. There’s a third light. In the crack itself.",
+  "how": "low"
+ },
+ {
+  "id": "teo-we-don-t-agree-whoever-wants-it-more-then",
+  "who": "TEO",
+  "text": "We don’t agree. Whoever wants it more, then.",
+  "how": ""
+ }
+]
